@@ -1,32 +1,40 @@
 # ICE MATRIX – Decoding the ICE Professional Review with Killer Scripts
 
-Focused on **Attribute 2–7** (2026 framework). Attribute 1 (Technical) is primarily evidenced through project reports and calculations.
+Focused on **Attribute 1–7** (2026 framework), grounded in Yuet Lai Court slope works.
 
 ## Structure of Each Attribute File
 
-Every Attribute follows the proven Matrix layout:
+0. Core Concept & Official Requirements  
+1. Strong Project Evidence  
+2. Killer Scripts (extreme scenarios + dynamic pivots)  
+3. Instant Fail Red Flags + Safe Rephrasing  
+4. Project Evidence Anchors + 30-second mantra  
 
-0. Core Concept & Grading Breakdown  
-1. Interview Experience Packaging (Consultant / Contractor / Client)  
-2. Presentation Slide Layouts & Verbal Pitching  
-3. The Devil’s Questions & Killer Scripts (5 extreme scenarios)  
-4. Instant Fail Red Flags + Safe Rephrasing  
-5. Ultimate Question Bank  
-6. Final Strategic Synthesis  
+## Status
+
+| Attribute | Status |
+|-----------|--------|
+| **1 Technical Application** | **FULL** – APP-24 3 m / 20 kPa, SLOPE/W, MTR method statements |
+| **2 Management & Leadership** | **FULL** – monitoring, CQI, MTR+BD hold-point programme |
+| 3 Commercial Ability | Structure only |
+| **4 Health, Safety & Welfare** | **FULL** – Consent QC, MTR interface, distress reporting |
+| 5 Sustainable Development | Structure only |
+| 6 Interpersonal / Communication | Structure only |
+| 7 Professional Commitment | Structure only |
 
 ## Hong Kong Specific Elements Covered
 
-- DWSS / SSSS smart site systems  
-- NEC4 mechanisms  
-- Construction Industry Security of Payment Ordinance (CISPO Cap. 652)  
-- DH Order / slope works / public housing context  
-- GEO guidelines & BD submission practice  
+- PNAP APP-24 railway protection (3 m exclusion, 20 kPa, bi-weekly monitoring)  
+- MTR letter 13 Jun 2025 (Silver Yeung) – 5 pre-commencement conditions  
+- BD Consent 13 Aug 2026 – grouting QC, CoP 2009, T5 reports  
+- DH Order / GEO / BD submission practice  
+- DWSS / SSSS, NEC4, CISPO (to be expanded in Attr 3)
 
 ## Priority Order for Study
 
-1. **Attribute 2** (Management & Leadership) – Fully written with Yuet Lai Court scripts  
-2. Attribute 4 (HSW) & Attribute 7 (Professional Commitment)  
-3. Attribute 3 (Commercial) & Attribute 5 (Sustainable Development)  
-4. Attribute 6 (Interpersonal & Communication)  
+1. `Attribute-01-Technical-Application.md`  
+2. `Attribute-02-Management-Leadership.md`  
+3. `Attribute-04-Health-Safety-Welfare.md`  
+4. Then Attr 3 / 5 / 6 / 7 as expanded  
 
-Start with `Attribute-02-Management-Leadership.md`.
+Cross-check evidence in `IPD/Yuet-Lai-Court-Evidence-Mapping.md` and close-out items in `IPD/BD-Consent-2026-08-Checklist.md`.
