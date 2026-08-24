@@ -13,50 +13,47 @@ This bootcamp is a practical, Hong Kong-focused toolkit for candidates preparing
 ```
 ICE-CPD-IPD-BOOTCAMP/
 ├── README.md
-├── MATRIX/                     # ICE Professional Review Killer Scripts
+├── MATRIX/
 │   ├── README.md
-│   ├── Attribute-02-Management-Leadership.md   # FULL (Yuet Lai Court scripts)
+│   ├── Attribute-02-Management-Leadership.md   # FULL
 │   ├── Attribute-03-Commercial-Ability.md
-│   ├── Attribute-04-Health-Safety-Welfare.md   # FULL (Consent 13 Aug 2026 scripts)
+│   ├── Attribute-04-Health-Safety-Welfare.md   # FULL (Consent + MTR/APP-24)
 │   ├── Attribute-05-Sustainable-Development.md
 │   ├── Attribute-06-Interpersonal-Skills.md
 │   └── Attribute-07-Professional-Commitment.md
-├── CPD/                        # Continuing Professional Development
+├── CPD/
 │   ├── README.md
 │   ├── Mandatory-Themes.md
 │   ├── DAP-Template.md
 │   └── PDR-Template.md
-├── IPD/                        # Initial Professional Development
+├── IPD/
 │   ├── README.md
-│   └── Yuet-Lai-Court-Evidence-Mapping.md      # Updated with Consent timeline & conditions
+│   ├── Yuet-Lai-Court-Evidence-Mapping.md      # Timeline + BD Consent + MTR + APP-24
+│   └── BD-Consent-2026-08-Checklist.md         # Pre-start checklist (BD + MTR)
 └── templates/
     └── Attribute2-OnePager.md
 ```
 
 ## Quick Start
 
-1. Read `MATRIX/Attribute-02-Management-Leadership.md` and `MATRIX/Attribute-04-Health-Safety-Welfare.md` (both now full with Yuet Lai Court / Consent scripts).
-2. Use `templates/Attribute2-OnePager.md` for last-minute interview revision.
-3. Maintain your DAP & PDR using the templates in `/CPD`.
-4. Map your project evidence in `/IPD` (now includes 13 Aug 2026 Consent).
+1. Read `MATRIX/Attribute-02-Management-Leadership.md` and `MATRIX/Attribute-04-Health-Safety-Welfare.md`.
+2. Use `IPD/BD-Consent-2026-08-Checklist.md` before any site works.
+3. Maintain DAP & PDR using templates in `/CPD`.
+4. Map evidence in `/IPD`.
 
 ## Official ICE References
 
 - [ICE Continuing Professional Development](https://www.ice.org.uk/your-career/continuing-professional-development)
-- ICE requires activity covering the three mandatory themes over a 3-year rolling period.
-- Traditional guidance: aim for **at least 30 hours** of relevant learning per year.
-- Keep an up-to-date **Development Action Plan (DAP)** and **Personal Development Record (PDR)**.
-- ICE audits ~5% of members annually.
+- Three mandatory themes over a 3-year rolling period; traditional guidance ≥ 30 hours/year.
+- Keep up-to-date DAP and PDR. ICE audits ~5% of members annually.
 
 ## Project Context (Yuet Lai Court)
 
-All Killer Scripts and evidence examples are grounded in the real project:
-- Feature No. 11NW-A/C16 (Sub-division No. 1)
-- Dangerous Hillside Order DH0008/NT/21/C
-- GI consent 12 Dec 2023; Geotechnical Report Aug 2025; BD Approval 27 Nov 2025
-- **BD Consent to commence Slope Remedial Works: 13 Aug 2026**
-- Key Consent conditions: soil-nail grouting QC, CoP 2009 supervision teams, T5 monthly reports to BD/GEO, T3/T1 hold points, distress/landslide reporting, Pay for Safety Scheme
-- SLOPE/W modelling, soil nails, monitoring, drainage, sustainable measures
+- Feature No. 11NW-A/C16 (Sub-division No. 1), DH Order DH0008/NT/21/C
+- GI consent 12 Dec 2023 · Geotechnical Report Aug 2025 · BD Approval 27 Nov 2025
+- **MTR no-objection 13 Jun 2025** (Silver Yeung): APP-24; method statements prior agreement; joint site survey; programme + 24-hr contacts; ≥3 working days notice to Iris Law
+- **BD Consent 13 Aug 2026** (c.c. MTR): soil-nail grouting QC, CoP 2009 teams, T5 monthly reports to BD/GEO, T3/T1 hold points, distress/landslide reporting
+- **PNAP APP-24**: no soil nail within 3 m of underground railway structures without special agreement; pressure change ≤ 20 kPa
 
 ---
 

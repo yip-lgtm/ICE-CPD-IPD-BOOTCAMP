@@ -2,7 +2,7 @@
 
 **Project:** Dangerous Hillside Order DH0008/NT/21/C  
 **Location:** Nos. 51-57 Lai Cho Road, Kwai Chung, N.T. (KCTL 370)  
-**Key Documents:** 2022 EI Report, 2024 GI + Lab Tests, Aug 2025 Geotechnical Report, Nov 2025 BD Approval, **13 Aug 2026 BD Consent to Commence**
+**Key Documents:** 2022 EI Report, 2024 GI + Lab Tests, Aug 2025 Geotechnical Report, **MTR letter 13 Jun 2025**, Nov 2025 BD Approval, **13 Aug 2026 BD Consent to Commence**
 
 ## Statutory Timeline
 
@@ -11,13 +11,41 @@
 | DH Order | 22 Apr 2021 | DH0008/NT/21/C |
 | GI plans approved | 8 Feb 2023 | DH107/01/NT(4)(II) |
 | GI Consent (BD 103) | 12 Dec 2023 | NT474/2023/C |
+| BD circulated 1st Submission to MTR | 9 Jun 2025 | — |
+| **MTR no objection in principle (5 conditions)** | **13 Jun 2025** | O/RAP/LAK/0008-0009 (Silver Yeung) |
 | Slope remedial plans approved | 27 Nov 2025 | BD EB-SS-010-015-F01914-P001 |
 | Application for commencement consent | 6 Aug 2026 | — |
-| **Consent to commence Slope Remedial Works** | **13 Aug 2026** | Form BD 103 + letter |
+| **Consent to commence Slope Remedial Works** | **13 Aug 2026** | Form BD 103 + letter (c.c. MTR) |
 
 **AP:** Chan Pak Ming  
 **RGE / RSE correspondence also to:** Tsui Hon Chung  
 **Address:** Flat 3B, Famous Horse Centre, 1145-1153 Canton Road, Mong Kok
+
+---
+
+## MTR Letter 13 Jun 2025 – Railway Protection Conditions
+
+**From:** Silver Yeung, for Chief Railway Protection & Land Survey Manager (Operations)  
+**Ref:** O/RAP/LAK/0008-0009  
+**Conclusion:** No objection in principle, subject to:
+
+1. Works shall comply with **PNAP APP-24**  
+2. **Method statements** submitted for MTR comment and **prior agreement**  
+3. **Joint site survey** with MTR required before commencement  
+4. **Programme of works** and **24-hour emergency contact list** submitted to MTR before commencement  
+5. Advance notice of at least **3 working days** to Mr Iris LAW (9176 8516) for inspection before commencement  
+
+**Contacts:** Iris Law 9176 8516 · Hansel Kwok 2688 1372 · Silver Yeung 2688 1358  
+AP/RSE to establish effective communication channel and notify Iris Law ≥3 working days before commencement.
+
+### PNAP APP-24 – Key technical limits for this project
+
+| Requirement | Limit |
+|-------------|--------|
+| Soil nail / borehole / well / geotechnical installation near underground railway structures | **No installation within 3 m** of any point of underground railway structures/facilities unless prior special agreement of MTRCL |
+| Piling | Not within 3 m of railway fence/wall, or 7 m of nearest track centreline (unless special agreement) |
+| Pressure change on underground railway structures | Vertical or horizontal **≤ 20 kPa** (excavation, filling, dewatering, foundations, field testing) |
+| Monitoring | Dedicated railway monitoring plan; inform MTRCL of commencement; send monitoring records **bi-weekly** (or as agreed) |
 
 ---
 
@@ -55,31 +83,34 @@
 
 | Attribute | Strong Evidence from Project | Suggested Key Files |
 |-----------|------------------------------|---------------------|
-| 1. Understanding & Practical Application | Lab parameter interpretation, multi-layer SLOPE/W, groundwater sensitivity, soil nail design, no-fines pits | GI Report, Lab Report, Geotech Report, SLOPE/W outputs |
-| 2. Management & Control / Leadership | Monitoring programme, resource re-allocation, design variation response, **translation of Consent conditions into supervision programme & T5 monthly reporting cycle**, junior development | Monitoring reports, Consent letter, supervision plan |
-| 3. Health, Safety & Welfare | Site safety plan, piezometer thresholds, **Consent-mandated grouting QC, CoP 2009 staged supervision, T3/T1 hold points, distress/landslide reporting, Pay for Safety** | Consent letter + Appendix A, RAMS, T5 reports |
-| 4. Sustainable Development | Hydroseeding / vegetation vs concrete, green long-term measures, embodied vs operational carbon | Green measures memo, maintenance plan |
-| 5. Communication | Internal presentations, tender outline, **multi-party copy list (IO, GEO, MTR, DSD, DLO), monthly T5 → RGE → BD/GEO formal submissions** | Meeting minutes, Consent c.c. list, monthly reports |
-| 6. Professional Commitment & Ethics | Compliance with BD approval + **Consent conditions**, competence limits, no works before consent, amendments before completion certification | BD Approval 27 Nov 2025, Consent 13 Aug 2026 |
-| 7. Technical Leadership | Critical sections, parameter leadership, mentoring, **explaining why soil-nail / ELS / retaining-wall stages need graded supervision and T5 reporting** | Critical sections report, supervision briefing notes |
+| 1. Understanding & Practical Application | Lab parameters, SLOPE/W, groundwater sensitivity, soil nail design, **APP-24 3 m exclusion & 20 kPa pressure check** | GI/Lab/Geotech Reports, SLOPE/W, APP-24 assessment |
+| 2. Management & Control / Leadership | Consent → supervision programme; **MTR 5 pre-commencement hold points** (method statements, joint survey, programme, 3-day notice) | Consent letter, MTR letter 13 Jun 2025, supervision plan |
+| 3. Health, Safety & Welfare | Grouting QC, CoP 2009 teams, T5 reports, distress reporting, **railway protection APP-24 + MTR conditions** | Consent + Appendix A, MTR letter, RAMS |
+| 4. Sustainable Development | Hydroseeding / vegetation vs concrete, green long-term measures | Green measures memo, maintenance plan |
+| 5. Communication | Multi-party copy list; **MTR channel (Silver Yeung / Iris Law)**; bi-weekly railway monitoring records | Consent c.c., MTR correspondence |
+| 6. Professional Commitment & Ethics | No works before consent; **“no objection in principle” ≠ unconditional clearance** until MTR conditions closed | BD Approval, Consent, MTR letter |
+| 7. Technical Leadership | Graded supervision rationale; **explaining 3 m / 20 kPa limits and why method statements need MTR prior agreement** | Briefing notes, APP-24 check |
 
 ---
 
 ## Ready-to-Use Evidence Statements
 
 ### Attribute 1
-“I interpreted laboratory results for c′ and φ′ of HDG/CDG, constructed multi-layer SLOPE/W models using the Morgenstern-Price method, performed groundwater sensitivity and surcharge analyses, verified results against the Bishop method (within 5%), and produced the soil nail schedule and no-fines concrete pit replacement details that formed part of the BD-approved submission.”
+“I interpreted laboratory results for c′ and φ′ of HDG/CDG, constructed multi-layer SLOPE/W models using the Morgenstern-Price method, performed groundwater sensitivity and surcharge analyses, verified results against the Bishop method (within 5%), and produced the soil nail schedule and no-fines concrete pit replacement details that formed part of the BD-approved submission. I also checked the layout against PNAP APP-24: no soil nail or borehole within 3 m of underground railway structures without MTR special agreement, and pressure change limited to 20 kPa.”
 
-### Attribute 2 (Consent → Management)
-“After BD granted consent on 13 August 2026, I translated the statutory conditions into a workable supervision and reporting programme. That included allocating T5 resources for monthly findings reports to the RGE for formal submission to BD and GEO, ensuring T3-equivalent quality-control inspection at least weekly for reinforced concrete works, and confirming full-time T1 site coordination and an on-site inspection log book before any soil-nail grouting or excavation commenced.”
+### Attribute 2 (Consent + MTR → Management)
+“After BD granted consent on 13 August 2026, and following MTR’s letter of 13 June 2025 giving no objection in principle subject to five conditions, I treated each interface as a pre-commencement hold point: method statements for prior MTR agreement, joint site survey, programme and 24-hour emergency contact list to MTR, and at least three working days’ notice to Iris Law before any works started. Internally I allocated T5 resources for monthly findings reports to the RGE for formal submission to BD and GEO.”
 
-### Attribute 3 / HSW (Consent conditions)
-“Consent was expressly conditional on qualified supervision of grouting, grout sampling and cube testing, plus staged supervision of soil nails, excavation and lateral support, and retaining wall works under the 2009 Code of Practice. I treated those conditions as non-negotiable hold points: no grouting without competent supervision, no excavation without the specified AP/RGE/RSE/contractor team, and immediate reporting of any significant distress or landslide to BD and GEO.”
+### Attribute 3 / HSW
+“Consent was expressly conditional on qualified supervision of grouting and staged supervision under the 2009 Code of Practice. In parallel, MTR required compliance with PNAP APP-24 and specific pre-start controls. I treated both as non-negotiable: no grouting without competent supervision, no soil nail within the 3 m railway exclusion without special agreement, and immediate reporting of distress or landslide to BD and GEO.”
+
+### Attribute 5 (Communication)
+“I maintained the communication channel required by MTR with Silver Yeung and Iris Law, ensuring the June 2025 MTR conditions and the August 2026 BD consent (copied to MTR) were both closed before commencement.”
 
 ### Attribute 6 (Professional Commitment)
-“I recognised that consent under section 14 does not waive lease, statutory or neighbouring-utility constraints, and that the November 2025 approval conditions remain in force. My role was to keep the works within the approved plans and to obtain further approval and consent before any amendment is built.”
+“I did not treat ‘no objection in principle’ as unconditional clearance. Works would only proceed after method statements had prior MTR agreement and the joint site survey and advance notice requirements had been satisfied, and only within the approved plans under the BD consent.”
 
 ### Attribute 7 (Technical Leadership)
-“I briefed the site team on why the Consent distinguishes soil-nail, ELS and retaining-wall supervision streams and why T5 monthly reporting to BD/GEO is required: to protect the margin of safety of the slope and adjoining buildings throughout construction.”
+“I briefed the site team on why Consent distinguishes soil-nail, ELS and retaining-wall supervision streams, why T5 monthly reporting to BD/GEO is required, and why APP-24’s 3 m and 20 kPa limits exist: to protect the margin of safety of the slope, adjoining buildings and railway structures throughout construction.”
 
 (See also full Killer Scripts in `MATRIX/Attribute-02-Management-Leadership.md` and `MATRIX/Attribute-04-Health-Safety-Welfare.md`.)

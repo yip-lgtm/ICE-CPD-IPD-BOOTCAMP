@@ -1,6 +1,6 @@
 # Attribute 4 – Health, Safety and Welfare
 
-**Full Killer Scripts rewritten for Yuet Lai Court + BD Consent 13 Aug 2026**
+**Full Killer Scripts rewritten for Yuet Lai Court + BD Consent 13 Aug 2026 + MTR 13 Jun 2025 / APP-24**
 
 ## Official Requirements (Summary)
 1. Demonstrate sound knowledge of legislation, hazards and safe systems of work.  
@@ -13,11 +13,13 @@
 - Piezometer threshold monitoring + safety alerts  
 - Hierarchy of Control and Design for Safety on temporary works / pit replacement  
 - Residual risk management under DH Order  
-- **BD Consent 13 Aug 2026**: grouting QC, CoP 2009 supervision teams, T5 monthly reports to BD/GEO, T3/T1 hold points, distress/landslide reporting, Pay for Safety Scheme
+- **BD Consent 13 Aug 2026**: grouting QC, CoP 2009 supervision teams, T5 monthly reports to BD/GEO, T3/T1 hold points, distress/landslide reporting, Pay for Safety Scheme  
+- **MTR letter 13 Jun 2025**: no objection in principle subject to APP-24, method statements prior agreement, joint site survey, programme + 24-hr contacts, ≥3 working days notice to Iris Law  
+- **PNAP APP-24**: 3 m exclusion for soil nails near underground railway structures; pressure change ≤ 20 kPa; bi-weekly railway monitoring records
 
 ---
 
-## 5 Killer Scripts (Consent-focused)
+## 5 Killer Scripts
 
 ### Scenario 1: Grouting QC Hold Point Before First Soil Nail
 
@@ -33,14 +35,17 @@
 
 ---
 
-### Scenario 2: Translating Consent into a Supervision Team Structure
+### Scenario 2: MTR Interface Before Commencement (APP-24 + 5 Conditions)
 
 **Opening**  
-“The Consent required separate supervision streams for soil nails (AP + RGE + RSC), excavation and lateral support (AP + RSE + RGE + RGBC/RSC), and retaining wall works. I mapped each stream against the Technical Memorandum and the Code of Practice for Site Supervision 2009, confirmed the required Technically Competent Persons were available, and made the extent of supervision for each stage explicit in the site induction and the inspection checklists.”
+“MTR’s letter of 13 June 2025 gave no objection in principle only subject to five conditions, including compliance with PNAP APP-24. I treated those as pre-commencement hold points equal in weight to the BD consent: method statements for prior MTR agreement, joint site survey, programme and 24-hour emergency contact list to MTR, and at least three working days’ notice to Iris Law before any works started. I also checked that no soil nail would be installed within 3 m of underground railway structures without special agreement, and that pressure change remained within 20 kPa.”
 
 **Pivot**  
-- Q: How did you avoid gaps between streams?  
-  A: I treated interfaces (e.g. soil-nail installation inside an excavated face) as dual-hold-point activities so both the soil-nail and ELS supervisors signed off before work continued.
+- Q: ‘No objection in principle’ – why not just start?  
+  A: ‘In principle’ is not unconditional clearance. Starting without prior agreement on method statements or without the joint survey would have breached the MTR conditions that BD’s own circulation and consent process relied on.
+
+**Close**  
+“Railway protection is public safety. I close every external interface before the first excavation or nail, not after.”
 
 ---
 
@@ -81,21 +86,22 @@
 
 | Red Flag | Safe Rephrasing |
 |----------|-----------------|
-| “Safety is the contractor’s job.” | “Consent places supervision duties on AP, RGE, RSE and the contractor; I own the RGE-stream and hold-point compliance.” |
+| “Safety is the contractor’s job.” | “Consent and MTR conditions place duties on AP, RGE, RSE and the contractor; I own the hold-point compliance.” |
+| “MTR already said no objection.” | “‘No objection in principle’ still required method statements, joint survey and 3-day notice before start.” |
 | “We will sort the log book later.” | “The log book is a Consent condition and must be live on site before the relevant works start.” |
-| “Monthly reporting is just paperwork.” | “T5 monthly reports to BD/GEO are the formal mechanism that keeps the residual risk visible to the authorities.” |
-| “We can start and catch up on supervision.” | “No grouting or excavation starts until the statutory supervision team and QC arrangements are in place.” |
+| “We can start and catch up on supervision.” | “No grouting or excavation starts until BD supervision and MTR interface hold points are closed.” |
+| “The 3 m rule is only guidance.” | “APP-24 is a Consent and MTR condition: no soil nail within 3 m without special agreement.” |
 
 ---
 
 ## Project Evidence Anchors (Quick Recall)
 
 - Consent 13 Aug 2026 → grouting QC + CoP 2009 teams  
+- MTR 13 Jun 2025 → APP-24 + 5 pre-start conditions  
+- APP-24 → 3 m exclusion + 20 kPa pressure limit + bi-weekly records  
 - Appendix A → T3 weekly + T1 full-time + log book  
 - T5 → RGE → BD/GEO monthly (or more frequent)  
 - Distress / landslide → immediate BD + GEO report  
-- Pay for Safety Scheme recommendation  
-- Nov 2025 approval conditions still in force  
 
 ## 30-Second Mantra
-**Hold point → Competent person → Log it → Report residual risk → Never start without supervision**
+**Hold point → Competent person → MTR interface closed → Log it → Report residual risk → Never start without supervision**
