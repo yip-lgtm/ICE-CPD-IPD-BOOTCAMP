@@ -2,60 +2,42 @@
 
 **Decoding the ICE Professional Review with Killer Scripts + Complete CPD/IPD System**
 
-This bootcamp is a practical, Hong Kong-focused toolkit for candidates preparing for ICE Chartership (CEng MICE). It integrates:
+Hong Kong-focused toolkit for ICE Chartership (CEng MICE):
 
-- **ICE MATRIX**: Attribute 1–7 interview preparation with real Killer Scripts, Red Flags, and packaging strategies.
-- **CPD System**: Full compliance with ICE Continuing Professional Development requirements (mandatory themes, DAP, PDR, 30+ hours guidance).
-- **IPD Evidence**: Project-based mapping using the real Yuet Lai Court Feature No. 11NW-A/C16 (DH Order) slope works.
+- **ICE MATRIX**: Attributes 1–7 Killer Scripts, Red Flags, packaging.
+- **CPD**: Mandatory themes, DAP, PDR (≥30 hours guidance).
+- **IPD**: Yuet Lai Court Feature 11NW-A/C16 (DH Order) evidence + site commencement pack.
 
-## Repository Structure
+## Structure
 
 ```
 ICE-CPD-IPD-BOOTCAMP/
-├── README.md
-├── MATRIX/
-│   ├── README.md
-│   ├── Attribute-01-Technical-Application.md   # FULL (APP-24 + SLOPE/W + MTR)
-│   ├── Attribute-02-Management-Leadership.md   # FULL
-│   ├── Attribute-03-Commercial-Ability.md
-│   ├── Attribute-04-Health-Safety-Welfare.md   # FULL (Consent + MTR)
-│   ├── Attribute-05-Sustainable-Development.md
-│   ├── Attribute-06-Interpersonal-Skills.md
-│   └── Attribute-07-Professional-Commitment.md
-├── CPD/
-│   ├── README.md
-│   ├── Mandatory-Themes.md
-│   ├── DAP-Template.md
-│   └── PDR-Template.md
+├── MATRIX/          Attribute 1–7 Killer Scripts
+├── CPD/             DAP / PDR / mandatory themes
 ├── IPD/
-│   ├── README.md
-│   ├── Yuet-Lai-Court-Evidence-Mapping.md      # Timeline + BD Consent + MTR + APP-24
-│   └── BD-Consent-2026-08-Checklist.md         # Pre-start checklist (BD + MTR)
-└── templates/
-    └── Attribute2-OnePager.md
+│   ├── Yuet-Lai-Court-Evidence-Mapping.md
+│   ├── BD-Consent-2026-08-Checklist.md
+│   ├── Site-Commencement-Pack.md
+│   └── Soil-Nail-Coupler-Type1-Type2.md
+└── templates/      Attribute 2 one-pager
 ```
 
-## Quick Start
+## Project facts (Yuet Lai Court)
 
-1. Read Attribute 1, 2 and 4 under `/MATRIX` (all FULL).  
-2. Use `IPD/BD-Consent-2026-08-Checklist.md` before any site works.  
-3. Maintain DAP & PDR using templates in `/CPD`.  
-4. Map evidence in `/IPD`.
+| Item | Detail |
+|------|--------|
+| Feature / Order | 11NW-A/C16 (SD1) / DH0008/NT/21/C |
+| Lot | KCTL 370, Nos. 51–57 Lai Cho Road |
+| AP / RGE-RSE | Chan Pak Ming / Lau Chi Keung |
+| Plans approved | 27 Nov 2025 (ADM-19; App. A–E) |
+| Consent | 13 Aug 2026 (Form BD 103) |
+| MTR | 13 Jun 2025 O/RAP/LAK/0008-0009 — no objection in principle + 5 conditions |
+| DSD | 15 Jan 2025 + 19 Jun 2025 — no adverse comment + 11 obligations / CCTV |
+| APP-24 | No soil nail within 3 m of underground railway structures; Δp ≤ 20 kPa |
 
-## Official ICE References
+**Contacts:** Iris Law 9176 8516 · Silver Yeung 2688 1358 · Hansel Kwok 2688 1372 · F.W. Tang (DSD IOW/TK3) 2300 1309
 
-- [ICE Continuing Professional Development](https://www.ice.org.uk/your-career/continuing-professional-development)
-- Three mandatory themes over a 3-year rolling period; traditional guidance ≥ 30 hours/year.
-- Keep up-to-date DAP and PDR. ICE audits ~5% of members annually.
+## Official ICE CPD
 
-## Project Context (Yuet Lai Court)
-
-- Feature No. 11NW-A/C16 (Sub-division No. 1), DH Order DH0008/NT/21/C
-- GI consent 12 Dec 2023 · Geotechnical Report Aug 2025 · BD Approval 27 Nov 2025
-- **MTR no-objection 13 Jun 2025** (Silver Yeung): APP-24; method statements prior agreement; joint site survey; programme + 24-hr contacts; ≥3 working days notice to Iris Law
-- **BD Consent 13 Aug 2026** (c.c. MTR): soil-nail grouting QC, CoP 2009 teams, T5 monthly reports to BD/GEO
-- **PNAP APP-24**: no soil nail within 3 m of underground railway structures without special agreement; pressure change ≤ 20 kPa
-
----
-
-**Maintained for personal IPD/CPD preparation | 2026**
+- [ICE CPD](https://www.ice.org.uk/your-career/continuing-professional-development)
+- Three mandatory themes in a 3-year rolling period; traditional guidance ≥ 30 hours/year.

@@ -1,73 +1,69 @@
-# BD Consent 13 Aug 2026 + MTR Interface – Pre-commencement Checklist
+# Pre-commencement checklist — BD Consent + MTR + DSD
 
-**Project:** Feature No. 11NW-A/C16 (SD1), Yuet Lai Court  
-**Consent date:** 13 August 2026  
-**Approved plans:** 27 November 2025  
-**MTR letter:** 13 June 2025 (O/RAP/LAK/0008-0009, Silver Yeung)
+**Project:** Feature 11NW-A/C16 (SD1), Yuet Lai Court, KCTL 370  
+**Consent:** 13 Aug 2026 (BD 103) · **Plans:** 27 Nov 2025 · **MTR:** 13 Jun 2025 O/RAP/LAK/0008-0009  
+**DSD:** 15 Jan 2025 + confirmed 19 Jun 2025
 
-Use this checklist before any soil-nail grouting, excavation or retaining-wall works start.
+Full tickable workbook: see `Site-Commencement-Pack.md`.
 
-## 1. Pre-commencement hold points (BD)
+## 1. Statutory
 
-- [ ] Consent letter and Appendix A read and briefed to site team  
-- [ ] Nov 2025 approval conditions (Appendices A–E) confirmed still in force  
-- [ ] No works started before 13 Aug 2026 consent  
-- [ ] Neighbouring utilities / MTR / DSD interfaces noted
+- [ ] Consent on site; no works before 13 Aug 2026
+- [ ] Approved plans + Appendices A–E briefed; RGBC/RSC notified in writing
+- [ ] Supervision Plan lodged with BD
+- [ ] Works inside lot / Pink Hatched Black; owner/IO consent
 
-## 2. MTR Railway Protection (letter 13 Jun 2025 + PNAP APP-24)
+## 2. MTR (letter 13 Jun 2025 + APP-24)
 
-- [ ] Works planned in compliance with **PNAP APP-24**  
-- [ ] **Method statements** submitted to MTR and **prior agreement** obtained  
-- [ ] **Joint site survey** with MTR completed  
-- [ ] **Programme of works** submitted to MTR for record  
-- [ ] **24-hour emergency contact list** submitted to MTR for record  
-- [ ] Advance notice ≥ **3 working days** given to Mr Iris LAW (9176 8516) for inspection  
-- [ ] Communication channel with Silver Yeung / Iris Law confirmed  
-- [ ] Soil nail / borehole positions checked: **no installation within 3 m** of underground railway structures without MTR special agreement  
-- [ ] Pressure change on underground railway structures assessed **≤ 20 kPa**  
-- [ ] Dedicated railway monitoring plan in place; bi-weekly records to MTR arranged (or as agreed)
+- [ ] PNAP APP-24 compliance briefed
+- [ ] Method statements — MTR **prior written agreement**
+- [ ] Joint site survey signed
+- [ ] Programme + 24-hr list to MTR (sheets 05 and 09)
+- [ ] ≥ 3 working days’ notice to **Iris Law 9176 8516**
+- [ ] Channel with **Silver Yeung 2688 1358** / Hansel Kwok 2688 1372
+- [ ] No soil nail / borehole within **3 m** of underground railway structures without special agreement
+- [ ] Pressure change **≤ 20 kPa**
+- [ ] Railway monitoring; bi-weekly records to MTR
 
-**MTR contacts:** Iris Law 9176 8516 · Hansel Kwok 2688 1372 · Silver Yeung 2688 1358
+## 3. DSD / public drains (App. E)
 
-## 3. Soil-nail grouting QC (BO s.17(1) item 6)
+- [ ] Book CCTV with **F.W. Tang, IOW/TK3, 2300 1309 ≥ 1 month** ahead
+- [ ] CCTV extent / method agreed in writing; pre-works CCTV done (SRM + WMV ≥1000 kbps)
+- [ ] Seal existing connections; invite DSD inspection
+- [ ] Sedimentation tank operating
+- [ ] Discharge point agreed by DSD **before** EPD WPCO licence
+- [ ] No debris / silt / cementitious discharge to public SWD or sewers
+- [ ] If excavating over public drains: written notice ≥ 14 working days before backfill + joint inspection
 
-- [ ] Experienced & competent persons assigned for grouting supervision  
-- [ ] Grout mix sampling procedure agreed  
-- [ ] Test-cube making and curing procedure agreed  
-- [ ] First grouting held until above closed
+## 4. Condition survey + monitoring
 
-## 4. Supervision teams (CoP for Site Supervision 2009)
+- [ ] 祖堯邸 facing elevations / podium / drains photographed and crack-mapped
+- [ ] 悅麗苑 51–57 elevations surveyed
+- [ ] 麗祖路 carriageway, footpath, furniture, gullies surveyed
+- [ ] TBM + settlement + building tilt + piezometers commissioned
+- [ ] **Initial readings submitted to BD before commencement**
+- [ ] AAA levels briefed; HyD if road settlement ≥ Alarm
 
-| Work type | Required stream | Confirmed names / grades |
-|-----------|-----------------|--------------------------|
-| Soil nails | AP + RGE + RSC | |
-| ELS | AP + RSE + RGE + RGBC/RSC | |
-| Retaining wall | AP + RSE + RGE + RGBC/RSC | |
+## 5. Soil-nail QC + coupler
 
-- [ ] Extent of supervision for each stage written into checklists  
-- [ ] Interface activities (e.g. nails in excavated face) dual sign-off
+- [ ] Grout mix sampling, 100 mm cubes, HOKLAS lab named (1 per 10 batches or 10 m³/day)
+- [ ] Site-trial / buildability report to BD ≥ 1 week before working nails; GEO prior notice
+- [ ] Coupler = **Type 1** (CoP 3.2.8.3) CDB “soil nail works” + heat-shrink sleeve — not Type 2 ductility coupler unless specified
+- [ ] TCP T3 named for nail inspection; T5 monthly → RGE → BD + copy GEO
+- [ ] Inspection log book on site
 
-## 5. T5 / RGE reporting cycle
+## 6. Permits + establishment
 
-- [ ] T5 under RGE stream identified  
-- [ ] Monthly findings & recommendations → RGE → formal submission to BD + copy GEO  
-- [ ] Trigger for more frequent reporting defined (distress, unexpected GW, sequence deviation)
+- [ ] HyD TTA if occupying 麗祖路
+- [ ] EPD CNP if night / holiday PME; billing account + dump tickets
+- [ ] CWR cards + Labour Dept registers
+- [ ] Container / CLP / WSD live; no hydrant tap
+- [ ] BO chart + 24-hr list posted and issued to MTR
 
-## 6. Appendix A – RC / rebar works
+## 7. Escalation
 
-- [ ] RSE quality-control supervisor ≥ T3 appointed (inspection ≥ weekly + checklists)  
-- [ ] RGBC/RSC quality-control co-ordinator ≥ T1 appointed (full-time on site + checklists)  
-- [ ] Inspection log book on site (names, qualifications, date, time, items, results)
+- [ ] Significant distress or notable landslide → BD + GEO immediately
+- [ ] Pay for Safety items identified
 
-## 7. Ongoing duties
-
-- [ ] Precautionary measures for public, workers, adjoining properties  
-- [ ] Dust / noise control (PNAP APP-107, ADV-4)  
-- [ ] Prompt report of significant distress or notable landslide to BD and GEO  
-- [ ] Any amendment → approval + consent **before** construction of that amendment  
-- [ ] Pay for Safety Scheme recommended to client / main contractor
-
-## Sign-off
-
-Prepared by: ________________  Date: ________  
-Reviewed by RGE / AP: ________________  Date: ________
+**MTR:** Iris Law 9176 8516 · Silver Yeung 2688 1358 · Hansel Kwok 2688 1372  
+**DSD:** F.W. Tang 2300 1309 · Winnie Cheung 2300 1587

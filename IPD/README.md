@@ -1,5 +1,10 @@
 # IPD – Initial Professional Development
 
-This folder maps real project evidence (primarily Yuet Lai Court Feature No. 11NW-A/C16) to the ICE 7 Attributes for IPD Online and Professional Review preparation.
+Maps Yuet Lai Court Feature 11NW-A/C16 to the ICE 7 Attributes.
 
-See `Yuet-Lai-Court-Evidence-Mapping.md` for the detailed attribute-by-attribute evidence statements ready for SCE/DE sign-off.
+| File | Use |
+|------|-----|
+| `Yuet-Lai-Court-Evidence-Mapping.md` | Timeline + attribute evidence statements |
+| `BD-Consent-2026-08-Checklist.md` | Pre-start hold points (BD + MTR + DSD) |
+| `Site-Commencement-Pack.md` | 74-item pack: programme, box file, condition survey, monitoring, BO chart, permits |
+| `Soil-Nail-Coupler-Type1-Type2.md` | How to choose Type 1 vs Type 2 coupler (do not confuse with Type 2 HY bar) |
