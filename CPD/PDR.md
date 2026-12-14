@@ -1,7 +1,7 @@
 # Personal Development Record (PDR) / CPD Log
 
 **Member:** Kang Yip (Evan)
-**Membership:** ICE Graduate (Hong Kong) · IStructE Graduate (Hong Kong SAR)
+**Membership:** ICE Graduate (Hong Kong) · IStructE Graduate (Hong Kong SAR) · HKIE Graduate (since 6 Jan 2026)
 **Membership No.:** [to be completed by member]
 
 This record serves both ICE (CEng MICE) and IStructE (MIStructE) IPD / Professional Review, following the PDR template in ICE-CPD-IPD-BOOTCAMP. Entries before Dec 2026 are merged from the member's existing records (DAP.xlsx and ICE_CPD.pdf, uploaded 12 Dec 2026).
