@@ -19,8 +19,10 @@ This record serves both ICE (CEng MICE) and IStructE (MIStructE) IPD / Professio
 | AgentCon Hong Kong (AI Agents World Tour) | Conference / Technical Workshops | Full-day conference: talks, workshops and live demos on building, deploying and scaling AI agents; multi-agent systems, AI Ops, security, agentic design patterns, LLM gateway. | 11 Apr 2026 | 7.0 | Emerging AI agents & digital technologies (Attributes 1, 2, 7 as recorded) | Agent frameworks and evaluation; enterprise AI stack; security; multi-agent applications. | AI agent knowledge applicable to inspection, monitoring and smart infrastructure; technical leadership for CEng. |
 | Towngas Headquarters Visit | Technical Visit | Towngas Headquarters, 363 Java Road, Quarry Bay: green methanol, hydrogen (H₂ in Box charging pile, H₂ to Power fuel cell), sustainable aviation fuel, smart-city energy management, emissions data, stove efficiency. See detailed record below. | 12 Dec 2026, 14:00–15:30 | 1.5 | Sustainable Development (mandatory theme); Attribute 5 Sustainable Development; Attribute 7 Professional Commitment | Hydrogen safety sensing-plus-venting package; fuel cell + battery buffering; local green methanol/hydrogen operations; 0.23 kgCO₂e/kWh baseline; AI inspection mainstream. | Sustainable Development theme evidence; monitoring sensor knowledge; local decarbonisation case for Professional Review. |
 
-**Running Total Hours:** 33.0 hours itemised (2025: 3.0 h · 2026: 30.0 h). Guidance: ≥ 30 CPD hours/year; Career Appraisal requires a PDR covering at least the last three years.
-**Mandatory Themes covered:** Sustainable Development (strong). Safety & Risk and Ethical & Professional still need explicit coverage in the current cycle; Career Appraisal also requires current formal health, safety and welfare training in the PDR.
+| Integrity Capacity Building Workshop – Project Integrity Navigator (PIN) (HKIE CPD1201/2026) + ICAC Build on Integrity e-learning | Webinar / E-learning | ICAC workshop via Zoom on integrity risks in public works projects and the Project Integrity Navigator (PIN) framework; plus ICAC e-learning on professional ethics and corruption prevention for engineers in construction. See detailed record below. | 18 Dec 2026, 18:30–20:00 (e-learning completed before) | 2.5 | Ethical & Professional (mandatory theme); Attribute 7 Professional Commitment; Attribute 3 Commercial Ability | PIN structure and key components; common integrity risks in procurement and construction stages; engineers' role in integrity management alongside time, cost and quality objectives. | Explicit Ethical & Professional theme coverage; integrity-risk framework applicable to tendering, procurement and site supervision decisions. |
+
+**Running Total Hours:** 35.5 hours itemised (2025: 3.0 h · 2026: 32.5 h ICE counting; 31.5 h HKIE counting with AgentCon capped at 6.0 h). Guidance: ≥ 30 CPD hours/year; Career Appraisal requires a PDR covering at least the last three years.
+**Mandatory Themes covered:** Sustainable Development (strong); Ethical & Professional now explicitly covered (ICAC PIN workshop + Build on Integrity e-learning, 18 Dec 2026; HKIE CPD0201/2027 ethics seminar also registered for 23 Feb 2027). Safety & Risk still needs explicit coverage in the current cycle; Career Appraisal also requires current formal health, safety and welfare training in the PDR.
 
 **Record notes:**
 - Hours follow ICE_CPD.pdf. Two entries differ in DAP.xlsx (Communications Competition 4.0 h and HACTL 5.0 h there, vs 3.0 h each here), and ICE_CPD.pdf states a total of 36.5 h against 31.5 h itemised before the Towngas visit. To be confirmed by member before submission.
@@ -56,3 +58,25 @@ This record serves both ICE (CEng MICE) and IStructE (MIStructE) IPD / Professio
 
 #### Relevance
 - Sustainable development, energy transition, hydrogen safety and monitoring, smart networks and predictive maintenance. Map to specific ICE Attributes and IStructE Core Objectives when compiling IPD evidence.
+
+### 2026-12-18 — Integrity Capacity Building Workshop – Project Integrity Navigator (PIN)
+
+- **Date:** 18 December 2026 (Friday)
+- **Time:** 18:30–20:00 (Zoom webinar, joined before 19:00, attended ≥45 minutes)
+- **Duration:** 1.5 hours, plus 1.0 hour ICAC "Build on Integrity" e-learning completed beforehand (2.5 hours total, as recommended by HKIE)
+- **Organiser:** Independent Commission Against Corruption (ICAC), via HKIE CPD1201/2026
+- **Type:** Webinar / e-learning
+- **ICE mandatory theme:** Ethical & Professional
+
+#### Content
+- ICAC's role in safeguarding integrity of public works projects.
+- Common integrity risks in procurement and construction stages of public works projects.
+- Project Integrity Navigator (PIN), proposed in the 2023 Policy Address: structure and key components for managing corruption and integrity risks during project implementation while keeping time, cost and quality objectives concurrently achievable.
+- Engineers' involvement in PIN implementation as key stakeholders alongside clients, consultants and contractors.
+
+#### Learning points
+- Integrity risk is a project-management discipline, not only personal conduct: PIN embeds controls into procurement and construction stages where substandard works would threaten public safety and confidence.
+- The engineer's role spans client, consultant and contractor interfaces; integrity management must be designed into tendering, supervision and certification processes rather than added afterwards.
+
+#### Relevance
+- Explicit Ethical & Professional mandatory-theme evidence for ICE Career Appraisal; supports Attribute 7 Professional Commitment and Attribute 3 Commercial Ability (procurement integrity). E-attendance certificate to be issued within four weeks.
